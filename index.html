@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Markdown to HTML Converter - Công cụ chuyển đổi Markdown | Trương Vũ Linh</title>
+  <meta name="description"
+    content="Công cụ chuyển đổi Markdown sang HTML trực tuyến hỗ trợ đầy đủ các tính năng, được phát triển bởi Trương Vũ Linh, Frontend Developer.">
+  <meta name="keywords"
+    content="markdown converter, HTML converter, markdown to html, frontend tools, Truong Vu Linh, Frontend Developer">
+  <meta name="author" content="Trương Vũ Linh">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://markdown-converter.truongvulinh.com/">
+  <meta property="og:title" content="Complete Markdown to HTML Converter">
+  <meta property="og:description"
+    content="Công cụ chuyển đổi Markdown sang HTML trực tuyến hỗ trợ đầy đủ tính năng, được phát triển bởi Trương Vũ Linh.">
+  <meta property="og:image" content="https://markdown-converter.truongvulinh.com/preview.jpg">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://markdown-converter.truongvulinh.com/">
+  <meta property="twitter:title" content="Complete Markdown to HTML Converter">
+  <meta property="twitter:description"
+    content="Công cụ chuyển đổi Markdown sang HTML trực tuyến hỗ trợ đầy đủ tính năng, được phát triển bởi Trương Vũ Linh.">
+  <meta property="twitter:image" content="https://markdown-converter.truongvulinh.com/preview.jpg">
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://markdown-converter.truongvulinh.com/">
+
+  <!-- Favicon - Multiple formats for better browser compatibility -->
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <link rel="apple-touch-icon" href="favicon.ico">
+  <meta name="theme-color" content="#4ecdc4">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>🚀 Complete Markdown Converter</h1>
+      <p>CommonMark + GitHub Flavored Markdown • Full Feature Support</p>
+      <p>Developed by <strong>Trương Vũ Linh</strong> | Frontend Developer</p>
+    </div>
+
+    <div class="content">
+      <div class="section">
+        <h3>📝 Markdown Input</h3>
+        <textarea id="markdown-input" placeholder="# Welcome to Full Markdown Converter!
+
+Try all these features:
+
+## Headings (H1-H6)
+# Heading 1
+## Heading 2
+### Heading 3
+#### Heading 4
+##### Heading 5
+###### Heading 6
+
+## Text Formatting
+**Bold text** and __also bold__
+*Italic text* and _also italic_
+***Bold and italic***
+~~Strikethrough~~
+
+## Links & Images
+[Visit GitHub](https://github.com)
+![Sample Image](https://via.placeholder.com/300x200/4ecdc4/ffffff?text=Sample+Image)
+
+## Lists
+### Unordered
+- Item 1
+- Item 2
+  - Nested item
+* Alternative syntax
++ Another syntax
+
+### Ordered
+1. First item
+2. Second item
+   1. Nested numbered
+
+### Task Lists
+- [x] Completed task
+- [ ] Pending task
+
+## Code
+`inline code`
+
+```javascript
+function greet(name) {
+    console.log(`Hello, ${name}!`);
+}
+```
+
+## Blockquotes
+> This is a blockquote
+> It can span multiple lines
+>> And can be nested
+
+## Tables
+| Header 1 | Header 2 | Header 3 |
+|----------|----------|----------|
+| Row 1    | Data     | More     |
+| Row 2    | Info     | Content  |
+
+## Horizontal Rules
+---
+
+## Footnotes
+This text has a footnote[^1]
+
+[^1]: This is the footnote content
+
+## Emoji Support
+:smile: :heart: :rocket: :star:
+
+## Escape Characters
+\*Not italic\* \`Not code\`"></textarea>
+
+        <div class="example">
+          <h4>🌟 Supported Features:</h4>
+          <strong>Core:</strong> Headings, Bold, Italic, Links, Images, Code<br>
+          <strong>Lists:</strong> Unordered, Ordered, Task Lists<br>
+          <strong>Advanced:</strong> Tables, Blockquotes, Footnotes<br>
+          <strong>GitHub:</strong> Strikethrough, Emoji, Fenced Code<br>
+          <strong>Special:</strong> Horizontal Rules, Escape Characters
+        </div>
+      </div>
+
+      <div class="section">
+        <h3>🔧 HTML Output</h3>
+        <div id="html-output"></div>
+      </div>
+
+      <div class="section">
+        <h3>👀 Live Preview</h3>
+        <div id="preview"></div>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat">
+        <div class="stat-number" id="char-count">0</div>
+        <div class="stat-label">Characters</div>
+      </div>
+      <div class="stat">
+        <div class="stat-number" id="word-count">0</div>
+        <div class="stat-label">Words</div>
+      </div>
+      <div class="stat">
+        <div class="stat-number" id="line-count">0</div>
+        <div class="stat-label">Lines</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+
+  <!-- Structured data for SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Complete Markdown Converter",
+    "applicationCategory": "WebApplication",
+    "operatingSystem": "Web",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "author": {
+      "@type": "Person",
+      "name": "Trương Vũ Linh",
+      "jobTitle": "Frontend Developer",
+      "url": "https://github.com/vulinhnopro2704"
+    },
+    "description": "A complete markdown to HTML converter supporting CommonMark and GitHub Flavored Markdown.",
+    "keywords": "markdown, html, converter, frontend tools"
+  }
+  </script>
+
+  <!-- Footer with developer info -->
+  <footer style="text-align: center; padding: 20px; font-size: 14px; color: #666;">
+    <p>© 2025 | Developed with ❤️ by <a href="https://github.com/vulinhnopro2704"
+        style="color: #4ecdc4; text-decoration: none;">Trương Vũ Linh</a> | Frontend Developer</p>
+    <p>Tech stack: HTML, CSS, JavaScript</p>
+  </footer>
+</body>
+
+</html>
